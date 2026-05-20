@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do app</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+<div class="all">
+    <div class="top">
+       <i class="fa-solid fa-bars-staggered" style="rotate: 180deg;" id="menu"></i>
+       <h1>My Tasks</h1>
+       <i class="fa-solid fa-explosion" onclick="mode()" id="brightness"></i>
+        
+    </div>
+    <div class="inputbar">
+        <input class="" type="text" placeholder="Add a new task..."/>
+        <p id="add" onclick="add()">+</p>
+    </div>
+    <div class="navbar">
+        <ul>
+            <li><a href="" class="selected" id="all">All</a></li>
+            <li><a href="pending.html" id="pending">Pending</a></li>
+            <li><a href="completed.html"id="completed">Completed</a></li>
+        </ul>
+    </div>
+    <div class="todocontainer">
+        <div class="todobox">
+            <div class="check">
+                <input type="checkbox" class="checkbox" />
+            </div>
+            <div class="content">
+              <!--  <p class="content_text" id="text">Build a todo app</p> -->
+              <textarea class="content_text">Build a todo app</textarea >
+                <p id="dates"><i class="fa-regular fa-calendar"></i> Today</p>
+            </div>
+            <div class="del_edit">
+                <i class="fa-regular fa-pen-to-square"  id="edit"></i>
+                <i class="fa-regular fa-trash-can" id="deletes"></i>
+            </div>
+        </div>
+    </div>
+        <div class="bottom">
+            <div class="nav_calc">
+                <div class="total" id="box">
+                    <p id="nav_total">Total</p>
+                    <p id="total_number">1</p>
+                </div>
+                <div class="completed">
+                    <p id="nav_completed">Completed</p>
+                    <p id="completed_number">0</p>
+                </div>
+                <div class="Pending">
+                    <p id="nav_pending">Pending</p>
+                    <p id="pending_number">1</p>
+                </div>
+            </div>
+            <div class="clear">
+                Clear Completed Tasks
+            </div>
+        </div>
+    </div>
+
+
+
+
+<script src="todo.js"></script>
+</body>
+</html>

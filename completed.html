@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do app ( completed )</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+<div class="all">
+    <div class="top">
+       <i class="fa-solid fa-bars-staggered" style="rotate: 180deg;" id="menu"></i>
+       <h1>My Tasks</h1>
+       <i class="fa-solid fa-explosion" onclick="mode()" id="brightness"></i>
+        
+    </div>
+    <div class="inputbar">
+        <input class="other_input" type="text" placeholder="Search for completed task..."/>
+    </div>
+    <div class="navbar">
+        <ul>
+            <li><a href="index.html" id="all">All</a></li>
+            <li><a href="pending.html" id="pending">Pending</a></li>
+            <li><a href="completed.html"id="completed" class="selected">Completed</a></li>
+        </ul>
+    </div>
+    <div class="todocontainer">
+        <div class="todobox">
+            <div class="">
+                <input type="checkbox" class="checkbox" />
+            </div>
+            <div class="content">
+                <p class="content_text" id="text">Build a todo app</p>
+                <p id="dates"><i class="fa-regular fa-calendar"></i> Today</p>
+            </div>
+            <div class="del_edit">
+                <i class="fa-regular fa-pen-to-square"  id="edit"></i>
+                <i class="fa-regular fa-trash-can" id="deletes"></i>
+            </div>
+        </div>
+
+<script src="completed.js"></script>

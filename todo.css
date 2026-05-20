@@ -1,0 +1,358 @@
+:root {
+    --bg: #F7F7FB;
+    --text: #1a1a1a;
+    --box: #F2F0FF;
+    --input: #ffffff;
+    --border: rgba(128, 128, 128, 0.356);
+    --accent: #5A4CE0;
+    --accent-dark: #7C5CFF;
+    --delcol : #e0080b;
+    --clearcol: #5b4ce0;
+    --white: white;
+
+
+}
+.body_dark {
+    --bg: #0B0F1A;
+    --text: rgba(255, 255, 255, 0.85);
+    --box: #111827;
+    --input: #111827;
+    --border: rgba(128, 128, 128, 0.356);
+    --accent: #7C5CFF;
+    --delcol : #e24548da;
+    --clearcol: #5A4CE0;
+    --white: white;
+}
+*{
+        touch-action: manipulation;
+        /* color: rgb(43, 41, 41); */
+        font-family: sans-serif;
+        /* color: rgba(255, 255, 255, 0.767); */
+        scrollbar-width: none;
+    }
+    body{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        width: 100%;
+        background-color: var(--bg);
+        /* background-color: #0B0F1A; */
+        
+    }
+
+    .all{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    .top{
+        /* border: 2px solid black; */
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 95vw;
+        margin: 0 auto;
+    }
+    .top h1{
+        font-size: 19px;
+        color: var(--text);
+    }
+    .top i{
+        /* border: 2px solid black; */
+        height: 30px;
+        width: 30px;
+        text-align: center;
+        align-content: center;
+        color: var(--text);
+         /* color: rgba(255, 255, 255, 0.767); */
+
+    }
+    .animate{
+        opacity: 0;
+        transform: translateY(100%);
+        transition: all .3s ease;
+        
+        padding-top: 0;
+        padding-bottom: 0;
+        margin: 0;
+    }
+    .completed_animate{
+        opacity: 0;
+        transform: translateX(-100%);
+        transition: all .3s ease;
+        
+        padding-top: 0;
+        padding-bottom: 0;
+        margin: 0;
+    }
+    .pending_animate{
+        opacity: 0;
+        transform: translateX(100%);
+        transition: all .3s ease;
+        
+        padding-top: 0;
+        padding-bottom: 0;
+        margin: 0;
+    }
+    
+    .inputbar{
+        border: 2px soli black;
+        display: flex;
+        width: 95vw;
+        margin: 3px auto;
+        align-items: center;
+        
+    }
+    .inputbar input{
+        width: 100%;
+        position: relative;
+        height: 55px;
+        outline: none;
+        border-radius: 8px;
+        padding: 0 15% 0 3%;
+        border: 1px solid var(--border);
+        /* border: 1px solid rgba(128, 128, 128, 0.356); */
+
+        background-color: var(--input);
+        /* background-color: #111827; */
+        color: var(--text);
+    }
+    .other_input{
+        
+        width: 100%;
+        position: relative;
+        height: 55px;
+        outline: none;
+        border-radius: 8px;
+        padding: 0 3% !important;
+        border: 1px solid var(--border);
+        /* border: 1px solid rgba(128, 128, 128, 0.356); */
+
+        background-color: var(--input);
+        /* background-color: #111827; */
+        color: var(--text);
+    }
+
+    .inputbar #add{
+        /* border: 2px solid black; */
+        width: 30px;
+        height: 35px;
+        text-align: center;
+        align-content: center;
+        font-size: 26px;
+        font-weight: 300;
+        border-radius: 6px;
+        position: absolute;
+        right: 5%;
+        color: var(--input);
+        background-color: var(--accent);
+        /* background-color: #7C5CFF; */
+    }
+
+
+    .navbar{
+        /* border: 2px solid black; */
+        width: 95vw;
+        margin: 5px auto;
+    }
+    .navbar ul{
+        padding: 0;
+        margin: 0;
+        display: flex;
+        /* border: 2px solid black; */
+        justify-content: space-between;
+        height: 60px;
+        align-items: center;
+        
+    }
+    .navbar ul li{
+        list-style: none;
+        width: 30%;
+        height: 50%;
+        text-align: center;
+        align-content: center;
+        border-radius: 6px;
+        font-weight: 600;
+        color: var(--text);
+    }
+    .navbar ul li a{
+        height: 100%;
+        width: 100%;
+        align-content: center;
+        /* border: 2px solid black; */
+        display: block;
+        border-radius: 6px;
+        text-decoration: none;
+       color: var(--text);
+;
+    }
+    .navbar ul li a:hover{
+        /* background-color: #5A4CE0; */
+        border: 1px solid var(--border);
+        /* color: white; */
+        cursor: pointer;
+        
+    }
+
+    .todobox{
+        border: 1px solid gray;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 95vw;
+        margin: 10px auto;
+        border-radius: 8px;
+        /* background-color: #111827; */
+        border: 1px solid var(--border);
+        background-color: var(--input);
+       /* height: 90px; */
+        color: var(--white);
+       
+
+
+    }
+
+    .todobox div{
+        /* border: 2px solid black; */
+        width: 15vw;
+        text-align: center;
+    }
+    .check{
+       /* border: 2px solid blue !important; */
+        
+    }
+    .checkbox{
+        accent-color: var(--accent);
+        height: 16px;
+        width: 18px;
+        /* border-radius: 10px; */
+    }
+
+    .todobox .content{
+        /* border: 2px solid black; */
+        font-family: sans-serif;
+        width: 65vw;
+        text-align: left;
+        
+        
+    }
+    textarea{
+        width: 95%;
+        margin: 5px 0 -10px 0;
+        font-weight: 600;
+        color: var(--text);
+        outline: none;
+        background-color: var(--input);
+        font-size: 15.5px;
+        resize: none;
+        border: none;
+        align-content: center;
+        min-height: 20px;
+        max-height: 200px;
+        overflow-y: scroll;
+        font-style: italic;
+    }
+    .text_edit{
+        border: 1px solid var(--border);
+        border-radius: 6px;
+    }
+    .text_edit_btn{
+        border: 1px solid var(--text);
+        border-radius: 6px;
+        cursor: pointer;
+    }
+    .content_text{
+        font-weight: 600;
+        color: var(--text); 
+        /* color: rgba(255, 255, 255, 0.767); */
+    }
+
+    .todobox .content p{
+        /* border: 2px solid black; */
+        overflow: scroll;
+         color: var(--text); 
+         font-size: 13px;
+    }
+    .del_edit{
+        display: flex;
+        gap: 10px;
+        color: var(--text);
+    }
+    #deletes{
+        color: var(--delcol);
+        cursor: pointer;
+    }
+
+    #edit{
+        cursor: pointer;
+    }
+    
+    .bottom{
+        /* border: 2px solid black; */
+        width: 95vw;
+        margin: 10px auto;
+        border-radius: 8px;
+        font-weight: 700;
+        font-family: sans-serif;
+        background-color: var(--box);
+        /* background-color: #111827; */
+        padding-bottom: 1.5vh;
+    }
+
+    .nav_calc{
+        /* border: 2px solid black; */
+        display: flex;
+        justify-content: space-around;
+        /* width: 30%; */
+    }
+    .nav_calc div{
+        /* border: 2px solid black; */
+        width: 31.5%;
+        text-align: center;
+        margin: 4px 0 .5vh;
+        
+    }
+    .nav_calc div :nth-child(1){
+        color: var(--text);
+        
+    }
+    .dark_text{
+        color: rgba(255, 255, 255, 0.767) !important;
+        /* color: white; */
+        /* background-color: #111827; */
+
+    }
+    .nav_calc div :nth-child(2){
+        font-size: 22px;
+        color: var(--text);
+        /* color: white; */
+    }
+    .clear{
+        border: 2px solid var(--accent);
+        width: 90vw;
+        margin: 0 auto;
+        text-align: center;
+        height: 45px;
+        align-content: center;
+        border-radius: 6px;
+        color: var(--clearcol);
+    }
+    .cleared{
+        cursor: pointer;
+        background-color: var(--accent);
+        color: var(--white);
+       /* 7C5CFF*/
+
+
+    }
+
+    .dark_selected{
+        background-color: var(--accent);
+        color: var(--white);
+
+    }
+    .selected{
+        background-color: #5b4ce0;
+        color: white !important;
+
+    }
