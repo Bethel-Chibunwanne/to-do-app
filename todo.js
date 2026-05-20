@@ -109,6 +109,14 @@ function add() {
     updateTask();
 
 }
+inputbar.addEventListener('keydown', (e)=> {
+    if (e.key === 'Enter') {
+        console.log('Enter key clicked');
+        add();
+        
+    }
+})
+
 console.log(savedText);
 
 
